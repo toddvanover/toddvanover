@@ -6,20 +6,22 @@ Building practical AI systems, REST APIs, and automation tools with Python, Flas
 
 ---
 
-### Featured Coursework & Projects
+### Completed & Featured Projects
 
-* **[ai101-ticket-triage](https://github.com/toddvanover/ai101-ticket-triage)** — Hybrid ticket-routing system (Rule-based router + Naive Bayes classifier + human-in-the-loop escalation), held-out evaluation (`n=60`), and responsible-use impact audit (`IMPACT.md`, `SUMMARY.md`).
-* **maestro-backend-api** *(BE101–BE106)* — RESTful APIs, relational databases, authentication, authorization, and middleware. *(Coming soon)*
-* **maestro-python-foundations** *(PY101–PY104)* — Core logic, data structures, OOP simulations (Talent Arena), and relational data management. *(Coming soon)*
-* **maestro-frontend-labs** *(FE101–FE103)* — Responsive layouts, interactive UI components, and frontend capstone. *(Coming soon)*
+* **[ai101-ticket-triage](https://github.com/toddvanover/ai101-ticket-triage)** — Hybrid ticket-routing system (Rule-based router + Naive Bayes classifier + human-in-the-loop escalation at 0.4 cutoff), held-out test evaluation (`n=60`), and responsible-use impact audit (`IMPACT.md`, `RESULTS.md`, `SUMMARY.md`).
 
 ---
 
-### Upcoming 2027 Coursework
-* **College Math 200** — Starts Jan 4, 2027
-* **AI102** — Starts Jan 11, 2027
-* **AI103** — Starts Jan 25, 2027
-* **FE103** — Starts Feb 1, 2027
+### Coursework & Coding Work Built
+
+* **AI & Machine Learning (AI101):** Rule-based routing, Boolean logic & expert systems, BFS maze search, bag-of-words vectors & cosine similarity, Naive Bayes classification, confidence-cutoff tuning, and fairness/privacy auditing.
+* **Backend & Databases (BE101–BE106):** RESTful APIs, relational data modeling, authentication, authorization, and middleware with Python and Flask.
+* **Python & Software Engineering (PY101–PY104):**
+  * Object-Oriented Talent Arena simulation & game character class blueprints
+  * Relational data manager (students & courses) & dictionary-based warehouse inventory tracker
+  * Algorithmic tournament manager, score-sorting & performance analyzer
+  * Ancient Temple logic engine, interactive grocery receipt calculator, study-notes parser, metric conversion utility, and local Git backup script
+* **Frontend Web Development (FE101–FE102):** Web fundamentals, responsive HTML/CSS layouts, and interactive JavaScript UI components.
 
 ---
 
